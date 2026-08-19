@@ -44270,7 +44270,7 @@
   {
     "id": "task-vault",
     "name": "Task Vault",
-    "author": "guancyxx",
+    "author": "guancyxx (官小西)",
     "description": "One file per task with UUID identity, a seven-state machine, an execution log, delegation to AI agents, and hooks.",
     "repo": "guancyxx/task-vault"
   },

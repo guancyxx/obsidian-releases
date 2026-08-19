@@ -63,5 +63,6 @@ project: "[[work]]"
 
 ### Links
 
+- [Author — 官小西 (guancyxx)](https://guancyxx.cn) · [GitHub](https://github.com/guancyxx)
 - [Repository & docs](https://github.com/guancyxx/task-vault)
 - Full protocol spec (Chinese): [`docs/任务系统规范.md`](https://github.com/guancyxx/task-vault/blob/main/docs/%E4%BB%BB%E5%8A%A1%E7%B3%BB%E7%BB%9F%E8%A7%84%E8%8C%83.md)
