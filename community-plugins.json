@@ -44268,6 +44268,13 @@
     "repo": "chachagogogo/obsidian-kakao-book-search"
   },
   {
+    "id": "task-vault",
+    "name": "Task Vault",
+    "author": "guancyxx",
+    "description": "One file per task with UUID identity, a seven-state machine, an execution log, delegation to AI agents, and hooks.",
+    "repo": "guancyxx/task-vault"
+  },
+  {
     "id": "todoist-pomodoro-heatmap",
     "name": "Todoist Pomodoro Heatmap",
     "author": "mimo",
